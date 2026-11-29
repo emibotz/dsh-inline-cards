@@ -1,0 +1,24 @@
+{
+  "name": "@local/dsh-inline-cards",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Render declarative interactive cards in DeepSeek Harness chat.",
+  "author": "emibotz",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "CHANGELOG.md"],
+  "scripts": { "test": "node --test client.test.js" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-chat"]
+    }
+  }
+}

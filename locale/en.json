@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Inline interactive cards",
+    "description": "Renders dsh-card blocks as in-chat calculators with sliders, dropdowns, and rectangle diagrams. Card settings reset when reopened. No generated scripts run."
+  }
+}

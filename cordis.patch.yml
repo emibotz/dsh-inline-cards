@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-inline-cards
+      name: '@local/dsh-inline-cards'
